@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuiteCode: Block the AI. Keep the brain.</title>
+    <meta
+      name="description"
+      content="QuiteCode is a macOS app that blocks traffic to AI providers for a set amount of time, so you can practice thinking without a model doing it for you."
+    />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .logo {
+        width: 96px;
+        height: 96px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container text-center" style="max-width: 860px">
+      <header class="py-5">
+        <img class="logo mb-3" src="assets/logo.png" alt="QuiteCode logo" />
+        <h1 class="fw-semibold">QuiteCode</h1>
+        <p class="lead text-body-secondary mb-4">
+          A macOS app that blocks the AI for a while, so your brain does the
+          work.
+        </p>
+
+        <div class="row g-3 justify-content-center">
+          <div class="col-6 col-md-5">
+            <img
+              class="img-fluid rounded border"
+              src="assets/dark-theme.png"
+              alt="QuiteCode in dark mode: pick a session length and start a focus session"
+            />
+          </div>
+          <div class="col-6 col-md-5">
+            <img
+              class="img-fluid rounded border"
+              src="assets/light-theme.png"
+              alt="QuiteCode in light mode: pick a session length and start a focus session"
+            />
+          </div>
+        </div>
+      </header>
+
+      <!-- Why -->
+      <section class="py-5 border-top" id="why">
+        <h2 class="mb-5">Why I built this app</h2>
+        <div class="row g-4 text-start mt-3">
+          <div class="col-md-4">
+            <h3 class="h5">Our cognitive power is diminishing</h3>
+            <p class="text-body-secondary">
+              MIT ran EEGs on people writing with ChatGPT.
+              <a
+                href="https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/"
+                >Brain connectivity dropped by up to 55%</a
+              >, and most couldn't quote their own essay minutes later.
+              <a href="https://doi.org/10.3390/soc15010006"
+                >A 666 (for real)-person study</a
+              >
+              found the same: the more you lean on AI, the worse your thinking
+              gets. Use it or lose it.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h3 class="h5">Lack of focus</h3>
+            <p class="text-body-secondary">
+              Every "quick question" to a chat tab is a context switch. You stop
+              holding the problem in your head because you know the model will
+              hold it for you. That habit is hard to break with willpower alone,
+              which is why blockers work and good intentions don't.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h3 class="h5">Enjoy using my brain</h3>
+            <p class="text-body-secondary">
+              Wrestling with a hard problem and cracking it yourself feels
+              great. That pure, undistracted flow is where learning actually
+              happens, and it's exactly the part the model takes away from you.
+              I wanted it back.
+              <br />
+              <br />
+              A nice and short read also from
+              <a
+                href="https://jacob.gold/posts/programmers-need-to-start-meditating-now/"
+                target="_blank"
+                >Jake Goldstein</a
+              >
+              on this topic.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- How to buy -->
+      <section class="py-5 border-top" id="buy">
+        <h2 class="mb-3">How to buy?</h2>
+        <p class="lead mx-auto" style="max-width: 540px">
+          The pricing is simple:
+          <b class="fw-bold">$20, one-time fee</b>. Buy it directly, or download
+          it and use it 2 times for free first.
+        </p>
+        <div class="d-flex gap-2 justify-content-center mt-4">
+          <a
+            target="_blank"
+            href="https://github.com/gethopp/quite-code/releases"
+            class="btn btn-outline-primary btn-lg px-4"
+            >Download trial</a
+          >
+          <a
+            target="_blank"
+            href="https://buy.polar.sh/polar_cl_4dRFLLvw5RQmZUYWTzdHEKBVQdrlXYcWAuyRH1YTrNv"
+            class="btn btn-primary btn-lg px-4"
+            >Buy now</a
+          >
+        </div>
+      </section>
+
+      <section class="py-5 border-top text-start" id="faq">
+        <h2 class="mb-4 text-center">Frequently asked questions</h2>
+        <ol class="mx-auto" style="max-width: 640px">
+          <li class="mb-3">
+            <strong>What exactly does it block?</strong><br />
+            Network traffic from your Mac to AI providers (OpenAI, Anthropic,
+            Google, and friends) for the duration you pick. Everything else
+            keeps working: docs, Stack Overflow, your own head.
+          </li>
+          <li class="mb-3">
+            <strong>Is it really $20 forever?</strong><br />
+            Yes. One payment, no subscription, free updates.
+          </li>
+          <li class="mb-3">
+            <strong>Do I need an account?</strong><br />
+            No. There's no account, no cloud, no telemetry. It's a switch.
+          </li>
+          <li class="mb-3">
+            <strong>Why the project is not open-source?</strong><br />
+            I don't think there is anything to be gained by open-sourcing this
+            app. It's a simple app that does one thing and does it well. The
+            only thing that will need to be crowdsourced is the list of
+            providers to block.
+          </li>
+          <li class="mb-3">
+            <strong>Where to report issues?</strong><br />
+            For issues that you face, new providers that are not blocked
+            properly etc, feel free to open an issue on the
+            <a href="https://github.com/gethopp/quite-code" target="_blank"
+              >GitHub repository</a
+            >.
+          </li>
+          <li class="mb-3">
+            <strong>Is there a similar app?</strong><br />
+            There are adjacent apps that do a similar thing, like
+            <a href="https://selfcontrolapp.com/" target="_blank"
+              >SelfControl</a
+            >
+            but they fail to block the dynamic nature of AI providers as it
+            mainly targets <code>/etc/hosts</code> which does not block
+            effectively subdomains etc. I myself used SelfControl to block
+            access to YouTube and more websites.
+          </li>
+          <li class="mb-3">
+            <strong>How to uninstall the app?</strong><br />
+            To fully uninstall the app, and remove any lingering state, you can
+            click <code>File > Uninstall</code> from the menu bar while the app
+            is running.
+          </li>
+        </ol>
+      </section>
+
+      <footer class="py-4 border-top text-body-secondary">
+        <small
+          >This site was made on a Mac, by a human, mostly without asking a
+          model. Using my 🧠 a bit. <br />
+          For more of our products check
+          <a href="https://gethopp.app" target="_blank">gethopp.app</a></small
+        >
+      </footer>
+    </main>
+  </body>
+</html>
