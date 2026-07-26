@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>QuiteCode: Block the AI. Keep the brain.</title>
+    <title>QuiteCode: Get back into coding flow</title>
     <meta
       name="description"
-      content="QuiteCode is a macOS app that blocks traffic to AI providers for a set amount of time, so you can practice thinking without a model doing it for you."
+      content="Block AI coding tools for a focus session and give yourself time to think through the problem. Try two sessions free, then pay $14.99 once."
     />
     <link rel="icon" type="image/png" href="assets/logo.png" />
     <link rel="canonical" href="https://gethopp.github.io/quite-code/" />
@@ -16,11 +16,11 @@
     <meta property="og:url" content="https://gethopp.github.io/quite-code/" />
     <meta
       property="og:title"
-      content="QuiteCode: Block the AI. Keep the brain."
+      content="QuiteCode: Get back into coding flow"
     />
     <meta
       property="og:description"
-      content="QuiteCode is a macOS app that blocks traffic to AI providers for a set amount of time, so you can practice thinking without a model doing it for you."
+      content="Block AI coding tools for a focus session and give yourself time to think through the problem. Try two sessions free, then pay $14.99 once."
     />
     <meta
       property="og:image"
@@ -36,11 +36,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="QuiteCode: Block the AI. Keep the brain."
+      content="QuiteCode: Get back into coding flow"
     />
     <meta
       name="twitter:description"
-      content="QuiteCode is a macOS app that blocks traffic to AI providers for a set amount of time, so you can practice thinking without a model doing it for you."
+      content="Block AI coding tools for a focus session and give yourself time to think through the problem. Try two sessions free, then pay $14.99 once."
     />
     <meta
       name="twitter:image"
@@ -56,6 +56,24 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <!-- Privacy-friendly analytics by Plausible -->
+    <script
+      async
+      src="https://plausible.io/js/pa-SK5LywHJKLYSVkwxXCBih.js"
+    ></script>
+    <script>
+      window.plausible =
+        window.plausible ||
+        function () {
+          (plausible.q = plausible.q || []).push(arguments);
+        };
+      plausible.init =
+        plausible.init ||
+        function (i) {
+          plausible.o = i || {};
+        };
+      plausible.init();
+    </script>
     <style>
       .logo {
         width: 96px;
@@ -67,101 +85,121 @@
     <main class="container text-center" style="max-width: 860px">
       <header class="py-5">
         <img class="logo mb-3" src="assets/logo.png" alt="QuiteCode logo" />
-        <h1 class="fw-semibold">QuiteCode</h1>
+        <p class="h5 fw-semibold mb-2">QuiteCode</p>
+        <h1 class="fw-semibold">Get back into coding flow.</h1>
         <p class="lead text-body-secondary mb-4">
-          A macOS app that blocks the AI for a while, so your brain does the
-          work.
+          Block AI coding tools for a while and give yourself time to think
+          properly about the problem in front of you.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2 justify-content-center mb-3">
+          <a
+            target="_blank"
+            href="https://github.com/gethopp/quite-code/releases/latest"
+            class="download-link btn btn-primary btn-lg px-4"
+            >Download for Mac (2 sessions free)</a
+          >
+          <a
+            target="_blank"
+            href="https://buy.polar.sh/polar_cl_4dRFLLvw5RQmZUYWTzdHEKBVQdrlXYcWAuyRH1YTrNv"
+            class="btn btn-outline-primary btn-lg px-4"
+            >Buy once for $14.99</a
+          >
+        </div>
+        <p class="text-body-secondary mb-4">
+          Made for macOS, with no account or telemetry. Everything else stays
+          online.
         </p>
 
         <div class="row g-3 justify-content-center">
-          <div class="col-6 col-md-5">
+          <div class="col-md-10">
             <img
               class="img-fluid rounded border"
               src="assets/dark-theme.png"
               alt="QuiteCode in dark mode: pick a session length and start a focus session"
             />
           </div>
-          <div class="col-6 col-md-5">
-            <img
-              class="img-fluid rounded border"
-              src="assets/light-theme.png"
-              alt="QuiteCode in light mode: pick a session length and start a focus session"
-            />
-          </div>
         </div>
       </header>
 
-      <!-- Why -->
-      <section class="py-5 border-top" id="why">
-        <h2 class="mb-5">Why I built this app</h2>
-        <div class="row g-4 text-start mt-3">
+      <!-- How it works -->
+      <section class="py-5 border-top" id="how">
+        <h2 class="mb-5">How it works</h2>
+        <div class="row g-4 text-start">
           <div class="col-md-4">
-            <h3 class="h5">Our cognitive power is diminishing</h3>
+            <h3 class="h5">Pick a time</h3>
             <p class="text-body-secondary">
-              MIT ran EEGs on people writing with ChatGPT.
-              <a
-                href="https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/"
-                >Brain connectivity dropped by up to 55%</a
-              >, and most couldn't quote their own essay minutes later.
-              <a href="https://doi.org/10.3390/soc15010006"
-                >A 666 (for real)-person study</a
-              >
-              found the same: the more you lean on AI, the worse your thinking
-              gets. Use it or lose it.
+              Choose how long you want to work without AI.
             </p>
           </div>
           <div class="col-md-4">
-            <h3 class="h5">Lack of focus</h3>
+            <h3 class="h5">Start your session</h3>
             <p class="text-body-secondary">
-              Every "quick question" to a chat tab is a context switch. You stop
-              holding the problem in your head because you know the model will
-              hold it for you. That habit is hard to break with willpower alone,
-              which is why blockers work and good intentions don't.
+              QuiteCode blocks connections to supported AI providers. Your
+              editor, documentation, Stack Overflow, and the rest of the
+              internet keep working as usual.
             </p>
           </div>
           <div class="col-md-4">
-            <h3 class="h5">Enjoy using my brain</h3>
+            <h3 class="h5">Stay with the problem</h3>
             <p class="text-body-secondary">
-              Wrestling with a hard problem and cracking it yourself feels
-              great. That pure, undistracted flow is where learning actually
-              happens, and it's exactly the part the model takes away from you.
-              I wanted it back.
-              <br />
-              <br />
-              A nice and short read also from
-              <a
-                href="https://jacob.gold/posts/programmers-need-to-start-meditating-now/"
-                target="_blank"
-                >Jake Goldstein</a
-              >
-              on this topic.
+              Once you start a session, you cannot shorten or cancel it.
             </p>
+            <p class="text-body-secondary">Old-school coding, whenever you miss it.</p>
           </div>
         </div>
       </section>
 
-      <!-- How to buy -->
+      <!-- Why -->
+      <section class="py-5 border-top text-start" id="why">
+        <div class="mx-auto" style="max-width: 640px">
+          <h2 class="mb-4 text-center">Why we made QuiteCode</h2>
+          <p>
+            AI makes us faster. But we noticed that our days were starting to
+            feel like a series of interruptions.
+          </p>
+          <p>
+            We missed staying focused for prolonged periods of time.
+            So we built QuiteCode to help us stay focused and code the old-school way.
+          </p>
+          <p class="mb-0">
+            Jake Goldstein wrote a short piece about this
+            <a
+              href="https://jacob.gold/posts/programmers-need-to-start-meditating-now/"
+              target="_blank"
+              >feeling</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <!-- Pricing -->
       <section class="py-5 border-top" id="buy">
-        <h2 class="mb-3">How to buy?</h2>
+        <h2 class="mb-3">Try it free. Buy it once.</h2>
         <p class="lead mx-auto" style="max-width: 540px">
-          The pricing is simple:
-          <b class="fw-bold">$14.99, one-time fee</b>. Buy it directly, or
-          download it and use it 2 times for free first.
+          Try two focus sessions for free. If QuiteCode works for you, it is
+          <b class="fw-bold">$14.99</b> to keep using it. You pay once, with no
+          subscription.
         </p>
-        <div class="d-flex gap-2 justify-content-center mt-4">
+        <div class="d-flex flex-wrap gap-2 justify-content-center mt-4">
           <a
             target="_blank"
-            href="https://github.com/gethopp/quite-code/releases"
-            class="btn btn-outline-primary btn-lg px-4"
-            >Download trial</a
+            href="https://github.com/gethopp/quite-code/releases/latest"
+            class="download-link btn btn-primary btn-lg px-4"
+            >Download for Mac</a
           >
           <a
             target="_blank"
             href="https://buy.polar.sh/polar_cl_4dRFLLvw5RQmZUYWTzdHEKBVQdrlXYcWAuyRH1YTrNv"
-            class="btn btn-primary btn-lg px-4"
-            >Buy now</a
+            class="btn btn-outline-primary btn-lg px-4"
+            >Buy QuiteCode for $14.99</a
           >
         </div>
+        <p class="text-body-secondary mt-3 mb-0">
+          If you change your mind,
+          <a href="mailto:costa@gethopp.app">contact us</a> within five days
+          and we will refund you.
+        </p>
       </section>
 
       <section class="py-5 border-top text-start" id="faq">
@@ -169,56 +207,70 @@
         <ol class="mx-auto" style="max-width: 640px">
           <li class="mb-3">
             <strong>What exactly does it block?</strong><br />
-            Network traffic from your Mac to AI providers (OpenAI, Anthropic,
-            Google, and friends) for the duration you pick. Everything else
-            keeps working: docs, Stack Overflow, your own head.
+            QuiteCode blocks network traffic from your Mac to supported AI
+            providers, including OpenAI, Anthropic, Google, and others. Your
+            editor, documentation, Stack Overflow, and the rest of the internet
+            keep working.
           </li>
           <li class="mb-3">
-            <strong>What if I don't like it?</strong><br />
-            We offer a 5-day money-back guarantee. If QuiteCode doesn't work for
-            you, just email us and we'll refund you in full with no questions
-            asked.
+            <strong>Can I end a focus session early?</strong><br />
+            No. Pick a duration you can commit to because access returns only
+            when the timer runs out. Closing the app won't work.
           </li>
           <li class="mb-3">
             <strong>Do I need an account?</strong><br />
-            No. There's no account, no cloud, no telemetry. It's a switch.
+            No. QuiteCode runs on your Mac and does not need an account. There
+            is no cloud service or telemetry.
           </li>
           <li class="mb-3">
-            <strong>Where to report issues?</strong><br />
-            For issues that you face, new providers that are not blocked
-            properly etc, feel free to open an issue on the
-            <a href="https://github.com/gethopp/quite-code" target="_blank"
-              >GitHub repository</a
+            <strong>Can I try it before paying?</strong><br />
+            Yes. Your first two focus sessions are free.
+          </li>
+          <li class="mb-3">
+            <strong>What if I don't like it?</strong><br />
+            <a href="mailto:costa@gethopp.app">Contact us</a> within five days
+            of buying QuiteCode and we will refund you.
+          </li>
+          <li class="mb-3">
+            <strong>What if an AI provider is not blocked?</strong><br />
+            <a
+              href="https://github.com/gethopp/quite-code/issues/new"
+              target="_blank"
+              >Open an issue on GitHub</a
             >.
-          </li>
-          <li class="mb-3">
-            <strong>Is there a similar app?</strong><br />
-            There are adjacent apps that do a similar thing, like
-            <a href="https://selfcontrolapp.com/" target="_blank"
-              >SelfControl</a
-            >
-            but they fail to block the dynamic nature of AI providers as it
-            mainly targets <code>/etc/hosts</code> which does not block
-            effectively subdomains etc. I myself used SelfControl to block
-            access to YouTube and more websites.
+            We will add it to the list.
           </li>
           <li class="mb-3">
             <strong>How to uninstall the app?</strong><br />
-            To fully uninstall the app, and remove any lingering state, you can
-            click <code>File > Uninstall</code> from the menu bar while the app
-            is running.
+            Open QuiteCode and choose <code>File > Uninstall</code>. This
+            removes the app and any state it left on your Mac.
           </li>
         </ol>
       </section>
 
       <footer class="py-4 border-top text-body-secondary">
         <small
-          >This site was made on a Mac, by a human, mostly without asking a
-          model. Using my 🧠 a bit. <br />
+          >This site was made on a Mac, by humans, mostly without asking a
+          model. We used our brains a bit. <br />
           For more of our products check
           <a href="https://gethopp.app" target="_blank">gethopp.app</a></small
         >
       </footer>
     </main>
+    <script>
+      fetch("https://api.github.com/repos/gethopp/quite-code/releases/latest")
+        .then((response) => response.ok && response.json())
+        .then((release) => {
+          const dmg = release?.assets.find((asset) =>
+            asset.name.endsWith(".dmg"),
+          );
+          if (dmg) {
+            document
+              .querySelectorAll(".download-link")
+              .forEach((link) => (link.href = dmg.browser_download_url));
+          }
+        })
+        .catch(() => {});
+    </script>
   </body>
 </html>
